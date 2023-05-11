@@ -15,7 +15,7 @@
 - [Raspadinha](#raspadinha)
 - [Totogolo](#totogolo)
 - [PLACARD](#placard)
-- [M1LHÃO](#m1lhão)
+- [MILHÃO](#milhão)
 - [GALOPE](#galope)
 
 ## Lotaria Nacional
@@ -74,7 +74,7 @@ Os sorteios do Euromilhões realizam-se às terças-feiras e sextas-feiras, em P
 
 ## PLACARD]
 
-## M1LHÃO
+## MILHÃO
 
 Por cada aposta simples registada no Euromilhões (5 Números + 2 Estrelas), o sistema central de apostas gera, automaticamente, um código alfanumérico único, composto por 3 letras e 5 números.
 

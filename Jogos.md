@@ -32,7 +32,7 @@ Os sorteios da Lotaria Clássica realizam-se todas as segundas-feiras, pelas 21:
 
 ## Totobola
 
-Nos concursos normais (semanais), a chave de resultados completa é conhecida no domingo à noite, e no caso dos concursos extraordinários, no domingo à noite (extra domingo), terça, quarta ou quinta-feira à noite (extra quinta).
+Nos concursos normais (semanais), a chave de resultados completa é conhecida no domingo à noite e no caso dos concursos extraordinários, no domingo à noite (extra domingo), terça, quarta ou quinta-feira à noite (extra quinta).
 
 Se, por qualquer motivo, após se terem iniciado, um ou mais jogos forem suspensos e não sejam até à data do concurso, o resultado válido para efeitos de chave será o que se registar no momento da paragem.
 

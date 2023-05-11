@@ -16,7 +16,7 @@
 
 ## Jogos
 
-Isto são os [Jogos](jogos.md)
+Isto são os [Jogos](Jogos)
 
 ## Prémios
 

@@ -9,13 +9,10 @@
 
 - [Jogos](#jogos)
 - [Prémios](#prémios)
-- [Regras e Procedimentos Gerais dos Jogos](#regrasProcGeraisJogos)
-- [Canais de Venda](#Canais de Venda)
-- [Processos de Negócio](#processosNegócio)
-- [Plataformas da SCML e Relação entre elas](#PlataformasRelações)
-- [Contribuição](#contribuição)
-- [Licença](#licença)
-- [Contato](#contato)
+- [Regras e Procedimentos Gerais dos Jogos](#regras-e-procedimentos-gerais-dos-jogos)
+- [Canais de Venda](#canais-de-venda)
+- [Processos de Negócio](#processos-de-negócio)
+- [Plataformas da SCML e Relação entre elas](#plataformas-da-scml-e-relação-entre-elas)
 
 ## Jogos
 
@@ -40,6 +37,3 @@ Os processos de Negócio são
 ## Plataformas da SCML e Relação entre elas
 
 Isto são as plataformas
-
-
-

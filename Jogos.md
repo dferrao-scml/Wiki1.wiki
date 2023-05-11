@@ -6,13 +6,13 @@
 
 ## HISTORIAL DOS JOGOS SANTA CASA
 
-- [Lotaria Nacional](#LN)
+- [Lotaria Nacional](#lotaria-nacional)
 - [Totobola](#totobola)
 - [Totoloto](#totoloto)
-- [Loto 2](#loto2)
-- [Euromilhões](#EM)
+- [Loto 2](#loto-2)
+- [Euromilhões](#euromilhões)
 - [Joker](#joker)
-- [Raspadinha](#LI)
+- [Raspadinha](#raspadinha)
 - [Totogolo](#totogolo)
 - [PLACARD](#placard)
 - [M1LHÃO](#milhão)
@@ -41,3 +41,45 @@ A 31 de janeiro de 2016, no concurso n.º 05/2016 foi atribuído o maior jackpot
 Este fantástico prémio ultrapassou, assim, o maior jackpot verificado até essa data, no valor de 783.723,00€, que havia sido atribuído no concurso n.º 08/2011 de 20 de fevereiro de 2011, a uma aposta registada no distrito de Lisboa.
 
 Para comemorar o 53º aniversário deste histórico jogo, o jornal “A Bola” publicou seis suplementos especiais inteiramente dedicados a curiosidades e factos ocorridos ao longo destes anos. Clique nas imagens para conhecê-los.
+
+## Totoloto
+
+Com uma probabilidade de ganho de um qualquer prémio de 1:7, o 1º prémio mínimo garantido é de 1 milhão de euros, sem limite de valor de Jackpot.
+
+A aposta simples do Totoloto foi 0,90€, por uma década, mas a partir de 21 de Outubro de 2021, a aposta é atualizada para 1€, permitindo uma melhoria em todas as categorias de prémios.
+
+Os sorteios do Totoloto realizam-se à Quarta-feira e ao Sábado, pelas 20h:30, na sala da sorte no DJ/SCML, com transmissão dos resultados da chave sorteada, pelas 23h00 no canal de televisão SIC, em rodapé.
+
+TOTOLOTO, é fácil, é barato e dá milhões!
+
+## Loto 2
+
+No dia 3 de março de 1997 foi lançado o 2º sorteio semanal do Totoloto, realizado à segunda-feira, denominado Loto 2.
+
+A 31 de janeiro de 2010, foi atribuído o maior prémio de sempre do Loto 2, no valor aproximado de 9 milhões de euros.
+
+O último sorteio realizou-se no dia 7 de março de 2011.
+
+## Euromilhões
+
+O Euromilhões consiste num jogo de Apostas Mútuas do tipo "Loto", com prognósticos sobre números: os apostadores prognosticam o resultado sobre o acerto de 5 números em 50 possíveis, na grelha de "Números", e o acerto de 2 números/estrelas em 12 possíveis, na grelha das "Estrelas".
+
+Os sorteios do Euromilhões realizam-se às terças-feiras e sextas-feiras, em Paris, pelas 20h00 (19h00 em Portugal), sendo transmitidos, no nosso país, em diferido na TVI.
+
+## Joker
+
+## Raspadinha
+
+## Totogolo
+
+## PLACARD]
+
+## M1LHÃO
+
+Por cada aposta simples registada no Euromilhões (5 Números + 2 Estrelas), o sistema central de apostas gera, automaticamente, um código alfanumérico único, composto por 3 letras e 5 números.
+
+O sorteio do M1LHÃO realiza-se, semanalmente, à sexta-feira, estando prevista a divulgação do resultado do mesmo em conjunto com o sorteio do Euromilhões.
+
+O primeiro sorteio do M1LHÃO decorreu no dia 30 de setembro de 2016 e código sorteado foi o BLZ 05467 no distrito de Braga.
+
+## GALOPE

@@ -66,13 +66,17 @@ O Euromilhões consiste num jogo de Apostas Mútuas do tipo "Loto", com prognós
 
 Os sorteios do Euromilhões realizam-se às terças-feiras e sextas-feiras, em Paris, pelas 20h00 (19h00 em Portugal), sendo transmitidos, no nosso país, em diferido na TVI.
 
+    Boletim Euromilhões
+    
+![boletimEM](https://github.com/dferrao-scml/Wiki1/assets/133235666/dd5d02bc-b966-4b9b-8aa7-5c93bf8f43e1)
+
 ## Joker
 
 ## Raspadinha
 
 ## Totogolo
 
-## PLACARD]
+## PLACARD
 
 ## MILHÃO
 

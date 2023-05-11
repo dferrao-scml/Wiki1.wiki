@@ -15,7 +15,7 @@
 - [Raspadinha](#raspadinha)
 - [Totogolo](#totogolo)
 - [PLACARD](#placard)
-- [M1LHÃO](#milhão)
+- [M1LHÃO](#m1lhão)
 - [GALOPE](#galope)
 
 ## Lotaria Nacional

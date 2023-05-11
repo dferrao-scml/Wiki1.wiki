@@ -20,11 +20,11 @@ Isto são os [Jogos](Jogos)
 
 ## Prémios
 
-Isto são os prémios
+Isto são os prémios.
 
 ## Regras e Procedimentos Gerais dos Jogos
 
-Isto são as Regras
+Isto são as Regras.
 
 ## Canais de Venda
 
@@ -32,8 +32,8 @@ Os canais de venda são..
 
 ## Processos de Negócio
 
-Os processos de Negócio são
+Os processos de Negócio são.
 
 ## Plataformas da SCML e Relação entre elas
 
-Isto são as plataformas
+Isto são as plataformas.

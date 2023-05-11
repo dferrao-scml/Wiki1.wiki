@@ -10,7 +10,7 @@
 - [Jogos](#jogos)
 - [Prémios](#prémios)
 - [Regras e Procedimentos Gerais dos Jogos](#regrasProcGeraisJogos)
-- [Canais de Venda](#uso)
+- [Canais de Venda](#Canais de Venda)
 - [Processos de Negócio](#processosNegócio)
 - [Plataformas da SCML e Relação entre elas](#PlataformasRelações)
 - [Contribuição](#contribuição)

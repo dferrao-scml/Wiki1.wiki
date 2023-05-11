@@ -24,7 +24,7 @@ Isto são os prémios.
 
 ## Regras e Procedimentos Gerais dos Jogos
 
-Isto são as Regras.
+Isto são as Regras dos jogos.
 
 ## Canais de Venda
 
